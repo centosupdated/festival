@@ -1,0 +1,14 @@
+SOURCES/festival-1.96-beta.tar.gz
+SOURCES/festdoc-1.4.2.tar.gz
+SOURCES/festival-spanish-voices_1.0.0.orig.tar.gz
+SOURCES/festlex_CMU.tar.gz
+SOURCES/festlex_POSLEX.tar.gz
+SOURCES/festvox_kallpc16k.tar.gz
+SOURCES/festvox_kedlpc16k.tar.gz
+SOURCES/festvox_nitech_us_awb_arctic_hts.tar.bz2
+SOURCES/festvox_nitech_us_bdl_arctic_hts.tar.bz2
+SOURCES/festvox_nitech_us_clb_arctic_hts.tar.bz2
+SOURCES/festvox_nitech_us_jmk_arctic_hts.tar.bz2
+SOURCES/festvox_nitech_us_rms_arctic_hts.tar.bz2
+SOURCES/festvox_nitech_us_slt_arctic_hts.tar.bz2
+SOURCES/speech_tools-1.2.96-beta.tar.gz

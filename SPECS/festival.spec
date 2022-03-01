@@ -1,7 +1,7 @@
 Name: festival
 Summary: Speech synthesis and text-to-speech system
 Version: 2.5.0
-Release: 16%{?dist}
+Release: 17%{?dist}
 
 URL: http://www.cstr.ed.ac.uk/projects/festival/
 # The Emacs file is GPL+, there is one TCL-licensed source file, and
@@ -56,6 +56,7 @@ Patch101: festival-2.5.0-use-system-speech-tools.patch
 Patch102: festival-2.5.0-use-system-libs.patch
 Patch103: festival-2.5.0-filesystem-standard.patch
 Patch104: festival-2.5.0-siteinit.patch
+Patch105: festival-2.5.0-pie.patch
 
 BuildRequires: gcc
 BuildRequires: gcc-c++
@@ -298,6 +299,7 @@ you can also interface with Festival in via the shell or with BSD sockets.
 %patch102 -p1 -b .use-system-libs
 %patch103 -p1 -b .filesystem-standard
 %patch104 -p1 -b .siteinit
+%patch105 -p1 -b .pie
 
 %build
 
@@ -489,6 +491,9 @@ exit 0
 
 
 %changelog
+* Wed Jan 26 2022 Matthias Clasen <mclasen@redhat.com> - 2.5.0-17
+- Link binaries with -pie. Related: rhbz:#2044857
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 2.5.0-16
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
